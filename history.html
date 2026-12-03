@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>역대 학생회 | 한국외국어대학교 통계학과</title>
+<meta name="description" content="한국외국어대학교 통계학과 역대 학생회 기록.">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="history">
+
+<main class="wrap" style="padding-bottom:120px">
+  <div class="phead up">
+    <div>
+      <nav class="seg ptabs" aria-label="학생회 페이지"><a href="council.html">현재 학생회</a><a href="history.html" aria-current="page">역대 학생회</a></nav>
+      <p class="eyebrow">HISTORY</p>
+      <h1>역대 학생회</h1>
+      <p class="lead">통계학과를 이끌어 온 학생회들의 이름과 활동을 모아뒀어요. 카드를 누르면 자세히 볼 수 있어요.</p>
+    </div>
+  </div>
+  <div class="gens" id="gens"><p class="empty">불러오는 중…</p></div>
+</main>
+
+<div class="ov" id="drawer">
+  <button class="ov-bg" type="button" aria-label="닫기" data-close></button>
+  <div class="drawer" role="dialog" aria-modal="true" aria-labelledby="h-title">
+    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:24px">
+      <span class="c notice" id="h-gen" style="font-size:15px;font-weight:700;color:var(--accent-text)"></span>
+      <button class="x" type="button" aria-label="닫기" data-close><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#111827" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    </div>
+    <div class="dlogo" id="h-logo"></div>
+    <h2 id="h-title"></h2>
+    <p class="meta" id="h-meta"></p>
+    <div id="h-body"></div>
+  </div>
+</div>
+
+<script src="config.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

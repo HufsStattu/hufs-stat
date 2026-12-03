@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>한국외국어대학교 통계학과</title>
+<meta name="description" content="한국외국어대학교 통계학과의 공지, 행사, 학생회 소식을 한곳에서.">
+<meta property="og:title" content="한국외국어대학교 통계학과">
+<meta property="og:description" content="공지, 행사, 학생회 소식을 한곳에서.">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="통계학과">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="home">
+
+<div class="wrap hero">
+  <div class="hero-l">
+    <p class="chip up"><i></i>한국외국어대학교 자연과학대학</p>
+    <h1 class="up" style="animation-delay:.08s">숫자 너머의<br>이야기를 읽다.</h1>
+    <p class="sub up" style="animation-delay:.18s">한국외국어대학교 통계학과의 공지와 행사, 학생회, 선배들의 이야기를 한곳에서 만나보세요.</p>
+    <div class="up" style="display:flex;flex-wrap:wrap;gap:12px;margin-top:40px;animation-delay:.28s">
+      <a class="btn btn-dark e" href="notice.html">최신 소식 보기 <span class="ar">→</span></a>
+      <a class="btn btn-soft e" href="gallery.html">행사 갤러리</a>
+    </div>
+  </div>
+  <div class="hero-r up" style="animation-delay:.2s">
+    <div class="logobox">
+      <img class="lg" src="assets/img/stat-logo-white.png" alt="한국외국어대학교 통계학과 로고 STAT, Habe Ambition Et Ardorem, since 1991">
+      <a class="glass" href="council.html#schedule">
+        <div><small>다가오는 행사</small><strong id="next-name">불러오는 중…</strong></div>
+        <em id="next-date"></em>
+      </a>
+    </div>
+  </div>
+</div>
+
+<div class="marquee" id="marquee-box" aria-label="학과 행사 목록">
+  <div class="marquee-in" id="marquee"></div>
+</div>
+
+<main class="wrap sections">
+
+  <section class="split rv" aria-labelledby="h-notice">
+    <div>
+      <p class="eyebrow">NOTICE</p>
+      <h2 class="h2" id="h-notice">놓치면 안 될<br>학과 소식</h2>
+      <a class="more" href="notice.html" style="display:inline-block;margin-top:28px">전체 보기 <span class="ar">→</span></a>
+    </div>
+    <div class="list" id="home-notice"></div>
+  </section>
+
+  <section class="rv" aria-labelledby="council-title">
+    <a class="banner lift" href="council.html">
+      <div style="flex:1 1 420px;min-width:0">
+        <p class="eyebrow">STUDENT COUNCIL</p>
+        <h2 class="h2" id="council-title">통계학과 학생회를<br>소개합니다</h2>
+        <p class="lead" style="margin:20px 0 0">학생회 구성, 공약, 행사 일정과 회의록을 확인해보세요.</p>
+      </div>
+      <span class="btn btn-dark">학생회 페이지 <span class="ar">→</span></span>
+    </a>
+  </section>
+
+  <section id="clubs-sec" class="rv" aria-labelledby="h-clubs">
+    <div style="display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin-bottom:48px">
+      <div><p class="eyebrow">CLUBS</p><h2 class="h2" id="h-clubs">함께 공부하는 학회</h2></div>
+      <a class="more" href="clubs.html">학회 소개 보기 <span class="ar">→</span></a>
+    </div>
+    <div class="clubs" id="home-clubs"></div>
+  </section>
+
+  <section class="rv" aria-labelledby="h-events">
+    <div style="display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin-bottom:48px">
+      <div><p class="eyebrow">ARCHIVE</p><h2 class="h2" id="h-events">함께한 순간들</h2></div>
+      <a class="more" href="gallery.html">갤러리 전체 보기 <span class="ar">→</span></a>
+    </div>
+    <div class="bento" id="bento"></div>
+  </section>
+
+  <section id="statup" class="dark rv" aria-labelledby="h-statup">
+    <div>
+      <p class="eyebrow">STAT-UP</p>
+      <h2 class="h2" id="h-statup">먼저 걸어간 선배들이<br>들려주는 진로 이야기</h2>
+      <p class="lead" id="statup-intro" style="margin:24px 0 0"></p>
+      <a class="btn btn-white e" id="statup-survey" href="#" target="_blank" rel="noopener" style="margin-top:36px">다음 강연 수요 조사 참여 <span class="ar">→</span></a>
+    </div>
+    <div id="talks"></div>
+  </section>
+
+  <section id="qna" class="rv" aria-labelledby="h-qna">
+    <p class="eyebrow">Q&amp;A</p>
+    <h2 class="h2" id="h-qna">궁금한 건 익명으로 편하게</h2>
+    <p class="lead" style="margin:12px 0 48px">이름 없이 질문하고, 재학생과 졸업생 선배가 답해요.</p>
+    <div class="cards">
+      <a class="card lift" id="qna-1" href="#"><div><h3>재학생 간 Q&amp;A</h3><p>수강신청, 전공 수업, 학교생활</p></div><span class="go">질문하러 가기 <span class="ar">→</span></span></a>
+      <a class="card lift" id="qna-2" href="#"><div><h3>졸업생 · 재학생 Q&amp;A</h3><p>진로, 취업, 대학원</p></div><span class="go">질문하러 가기 <span class="ar">→</span></span></a>
+    </div>
+  </section>
+</main>
+
+<script src="config.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

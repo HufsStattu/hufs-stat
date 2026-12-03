@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>갤러리 | 한국외국어대학교 통계학과</title>
+<meta name="description" content="한국외국어대학교 통계학과 행사 사진.">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="gallery">
+
+<main class="wrap" style="padding-bottom:120px">
+  <div class="phead up" style="margin-bottom:40px">
+    <div>
+      <p class="eyebrow">GALLERY</p>
+      <h1>함께한 순간들</h1>
+      <p class="lead">통계학과의 1년을 사진으로 남겼어요.</p>
+    </div>
+  </div>
+
+  <div class="chips up" role="tablist" aria-label="행사 선택" id="chips" style="animation-delay:.1s"></div>
+  <div class="masonry up" id="masonry" style="animation-delay:.18s"></div>
+  <p class="empty" id="g-empty" style="display:none">아직 올라온 사진이 없어요.</p>
+</main>
+
+<div class="ov dark-bg" id="lightbox">
+  <button class="ov-bg" type="button" aria-label="닫기" data-close></button>
+  <div class="lbox" role="dialog" aria-modal="true" aria-label="사진 크게 보기">
+    <div class="in">
+      <div class="pic" id="lb-pic" role="img"></div>
+      <div class="bar">
+        <div><p id="lb-ev"></p><small id="lb-pos"></small></div>
+        <div style="display:flex;gap:8px">
+          <button type="button" id="lb-prev" aria-label="이전 사진">←</button>
+          <button type="button" id="lb-next" aria-label="다음 사진">→</button>
+          <button type="button" class="cl" aria-label="닫기" data-close>✕</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="config.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
